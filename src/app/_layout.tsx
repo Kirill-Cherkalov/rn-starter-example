@@ -1,8 +1,9 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { useAuthStore } from "src/entities/authorization";
 
+import { useAuthStore } from "src/entities/authorization";
 import { AppProviders } from "src/providers/app-providers";
+import "src/shared/services/i18n";
 
 export default function RootLayout() {
   const { token, userId } = useAuthStore();

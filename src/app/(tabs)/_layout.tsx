@@ -1,9 +1,12 @@
 import { Redirect, Tabs } from "expo-router";
+import { useTranslation } from "react-i18next";
 import { useAuthStore } from "src/entities/authorization";
 import { AuthUserContext } from "src/shared/contexts/auth-user-context";
 
 export default function TabsLayout() {
   const { token, userId } = useAuthStore();
+
+  const { t } = useTranslation("auth");
 
   if (!userId || !token) {
     /**
@@ -19,11 +22,11 @@ export default function TabsLayout() {
       <Tabs screenOptions={{ headerShown: false }}>
         <Tabs.Screen
           name="assets"
-          options={{ title: "Assets", tabBarIcon: () => null }}
+          options={{ title: t("assets-screen.title") }}
         />
         <Tabs.Screen
           name="user-profile"
-          options={{ title: "Profile", tabBarIcon: () => null }}
+          options={{ title: t("user-profile-screen.title") }}
         />
       </Tabs>
     </AuthUserContext.Provider>

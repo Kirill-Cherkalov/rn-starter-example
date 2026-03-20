@@ -1,4 +1,5 @@
 import { Controller } from "react-hook-form";
+import { useTranslation } from "react-i18next";
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -13,17 +14,8 @@ import {
 import { useSignInForm } from "src/features/authorization/use-sign-in-form";
 
 export default function SignInScreen() {
-  const {
-    register,
-    setValue,
-    handleSubmit,
-    control,
-    reset,
-    errors,
-    isLoading,
-  } = useSignInForm();
-
-  console.log("SignInScreen", { errors });
+  const { handleSubmit, control, errors, isLoading } = useSignInForm();
+  const { t } = useTranslation("nonAuth");
 
   return (
     <KeyboardAvoidingView
@@ -31,14 +23,14 @@ export default function SignInScreen() {
       behavior={Platform.OS === "ios" ? "padding" : "height"}
     >
       <View style={styles.inner}>
-        <Text style={styles.title}>Sign In</Text>
+        <Text style={styles.title}>{t("sign-in-screen.title")}</Text>
 
         <Controller
           control={control}
           render={({ field: { onChange, onBlur, value } }) => (
             <TextInput
               style={styles.input}
-              placeholder="Email"
+              placeholder={t("sign-in-screen.email")}
               placeholderTextColor="#888"
               value={value}
               onChangeText={(value) => onChange(value)}
@@ -59,7 +51,7 @@ export default function SignInScreen() {
           render={({ field: { onChange, onBlur, value } }) => (
             <TextInput
               style={styles.input}
-              placeholder="Password"
+              placeholder={t("sign-in-screen.password")}
               placeholderTextColor="#888"
               value={value}
               onChangeText={(value) => onChange(value)}
@@ -81,7 +73,7 @@ export default function SignInScreen() {
           {isLoading ? (
             <ActivityIndicator color="#fff" />
           ) : (
-            <Text style={styles.buttonText}>Sign In</Text>
+            <Text style={styles.buttonText}>{t("sign-in-screen.title")}</Text>
           )}
         </TouchableOpacity>
       </View>

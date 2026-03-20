@@ -1,6 +1,9 @@
 import { Stack } from "expo-router";
+import { useTranslation } from "react-i18next";
 
 export default function UserProfileLayout() {
+  const { t } = useTranslation("auth");
+
   return (
     <Stack
       screenOptions={{
@@ -13,7 +16,10 @@ export default function UserProfileLayout() {
         },
       }}
     >
-      <Stack.Screen name="index" options={{ title: "Profile" }} />
+      <Stack.Screen
+        name="index"
+        options={{ title: t("user-profile-screen.title") }}
+      />
     </Stack>
   );
 }
