@@ -1,0 +1,4002 @@
+[
+    {
+        "id": 1,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 4425.07,
+        "dailyChangePercent": 3.49
+    },
+    {
+        "id": 2,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 3228.83,
+        "dailyChangePercent": 0.61
+    },
+    {
+        "id": 3,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1314.23,
+        "dailyChangePercent": 2.02
+    },
+    {
+        "id": 4,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 1958.99,
+        "dailyChangePercent": 4.77
+    },
+    {
+        "id": 5,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 1572.77,
+        "dailyChangePercent": -0.74
+    },
+    {
+        "id": 6,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 1025.78,
+        "dailyChangePercent": -3.87
+    },
+    {
+        "id": 7,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 819.37,
+        "dailyChangePercent": 0.01
+    },
+    {
+        "id": 8,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 722.75,
+        "dailyChangePercent": 2.87
+    },
+    {
+        "id": 9,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 617.93,
+        "dailyChangePercent": 3.32
+    },
+    {
+        "id": 10,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 3640.59,
+        "dailyChangePercent": 0.53
+    },
+    {
+        "id": 11,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 3600.42,
+        "dailyChangePercent": -1.98
+    },
+    {
+        "id": 12,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 394.46,
+        "dailyChangePercent": 4.21
+    },
+    {
+        "id": 13,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 3365.44,
+        "dailyChangePercent": -1.6
+    },
+    {
+        "id": 14,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 3492.92,
+        "dailyChangePercent": 2.81
+    },
+    {
+        "id": 15,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "crypto",
+        "currentPrice": 3953.63,
+        "dailyChangePercent": 0.79
+    },
+    {
+        "id": 16,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4697.5,
+        "dailyChangePercent": -4.36
+    },
+    {
+        "id": 17,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 2263.43,
+        "dailyChangePercent": 0.74
+    },
+    {
+        "id": 18,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 623.68,
+        "dailyChangePercent": 1.92
+    },
+    {
+        "id": 19,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 1380.41,
+        "dailyChangePercent": -4.78
+    },
+    {
+        "id": 20,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 3950.12,
+        "dailyChangePercent": 3.65
+    },
+    {
+        "id": 21,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2539.82,
+        "dailyChangePercent": -3.72
+    },
+    {
+        "id": 22,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 4179.32,
+        "dailyChangePercent": 0.72
+    },
+    {
+        "id": 23,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 4301.95,
+        "dailyChangePercent": -3.52
+    },
+    {
+        "id": 24,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 4344.52,
+        "dailyChangePercent": -1.47
+    },
+    {
+        "id": 25,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 3803.82,
+        "dailyChangePercent": 0.84
+    },
+    {
+        "id": 26,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 4389.36,
+        "dailyChangePercent": -3.37
+    },
+    {
+        "id": 27,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3857.63,
+        "dailyChangePercent": -0.79
+    },
+    {
+        "id": 28,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 205.09,
+        "dailyChangePercent": 2.28
+    },
+    {
+        "id": 29,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 331.5,
+        "dailyChangePercent": -0.25
+    },
+    {
+        "id": 30,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 3372.94,
+        "dailyChangePercent": 3.96
+    },
+    {
+        "id": 31,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 528.37,
+        "dailyChangePercent": 3.65
+    },
+    {
+        "id": 32,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 3015.98,
+        "dailyChangePercent": -2.81
+    },
+    {
+        "id": 33,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 240.39,
+        "dailyChangePercent": -4.81
+    },
+    {
+        "id": 34,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1872.08,
+        "dailyChangePercent": 1.71
+    },
+    {
+        "id": 35,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 3046.15,
+        "dailyChangePercent": -2.62
+    },
+    {
+        "id": 36,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 370.35,
+        "dailyChangePercent": 0.14
+    },
+    {
+        "id": 37,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 3446.38,
+        "dailyChangePercent": 1.95
+    },
+    {
+        "id": 38,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 3187.98,
+        "dailyChangePercent": 2.14
+    },
+    {
+        "id": 39,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 3593.29,
+        "dailyChangePercent": 0.91
+    },
+    {
+        "id": 40,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4962.33,
+        "dailyChangePercent": -3.59
+    },
+    {
+        "id": 41,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 1944.59,
+        "dailyChangePercent": -2.82
+    },
+    {
+        "id": 42,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 826.47,
+        "dailyChangePercent": -0.2
+    },
+    {
+        "id": 43,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 4067.92,
+        "dailyChangePercent": -4.82
+    },
+    {
+        "id": 44,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 1974.35,
+        "dailyChangePercent": 1.21
+    },
+    {
+        "id": 45,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3488.83,
+        "dailyChangePercent": 3.11
+    },
+    {
+        "id": 46,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 3788.71,
+        "dailyChangePercent": 4.84
+    },
+    {
+        "id": 47,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 4401.78,
+        "dailyChangePercent": -2.26
+    },
+    {
+        "id": 48,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 3294.67,
+        "dailyChangePercent": -2.54
+    },
+    {
+        "id": 49,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 1053.42,
+        "dailyChangePercent": 4.71
+    },
+    {
+        "id": 50,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 1638.96,
+        "dailyChangePercent": -2.14
+    },
+    {
+        "id": 51,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 4790.62,
+        "dailyChangePercent": -1.48
+    },
+    {
+        "id": 52,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 2764.08,
+        "dailyChangePercent": -3.87
+    },
+    {
+        "id": 53,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1772.02,
+        "dailyChangePercent": -1.02
+    },
+    {
+        "id": 54,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 942.59,
+        "dailyChangePercent": -2.9
+    },
+    {
+        "id": 55,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 4519.16,
+        "dailyChangePercent": -4.47
+    },
+    {
+        "id": 56,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 856.26,
+        "dailyChangePercent": -1.51
+    },
+    {
+        "id": 57,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1129.76,
+        "dailyChangePercent": 0.11
+    },
+    {
+        "id": 58,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1465.65,
+        "dailyChangePercent": 1.31
+    },
+    {
+        "id": 59,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 4087.25,
+        "dailyChangePercent": 2.85
+    },
+    {
+        "id": 60,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 3523.06,
+        "dailyChangePercent": 1.07
+    },
+    {
+        "id": 61,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 2514.1,
+        "dailyChangePercent": -3.23
+    },
+    {
+        "id": 62,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 3131.17,
+        "dailyChangePercent": -0.43
+    },
+    {
+        "id": 63,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2500.36,
+        "dailyChangePercent": -3.3
+    },
+    {
+        "id": 64,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 4368.96,
+        "dailyChangePercent": -0.78
+    },
+    {
+        "id": 65,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 660.01,
+        "dailyChangePercent": -0.29
+    },
+    {
+        "id": 66,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 834.17,
+        "dailyChangePercent": -1.47
+    },
+    {
+        "id": 67,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 1324.83,
+        "dailyChangePercent": 4.53
+    },
+    {
+        "id": 68,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 3231,
+        "dailyChangePercent": -0.49
+    },
+    {
+        "id": 69,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 3413.02,
+        "dailyChangePercent": 2.63
+    },
+    {
+        "id": 70,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 321.72,
+        "dailyChangePercent": 3.32
+    },
+    {
+        "id": 71,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 457.92,
+        "dailyChangePercent": 2.66
+    },
+    {
+        "id": 72,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 4829.97,
+        "dailyChangePercent": 2.29
+    },
+    {
+        "id": 73,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 3166.37,
+        "dailyChangePercent": -2.92
+    },
+    {
+        "id": 74,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 4826.6,
+        "dailyChangePercent": 1.66
+    },
+    {
+        "id": 75,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 3239.33,
+        "dailyChangePercent": -2.43
+    },
+    {
+        "id": 76,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4000.06,
+        "dailyChangePercent": -1.07
+    },
+    {
+        "id": 77,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 2086.57,
+        "dailyChangePercent": 0.53
+    },
+    {
+        "id": 78,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 194.48,
+        "dailyChangePercent": 4.82
+    },
+    {
+        "id": 79,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 127.06,
+        "dailyChangePercent": 4.35
+    },
+    {
+        "id": 80,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 729.99,
+        "dailyChangePercent": -2.22
+    },
+    {
+        "id": 81,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 817.87,
+        "dailyChangePercent": 1.35
+    },
+    {
+        "id": 82,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 3881.95,
+        "dailyChangePercent": -3.13
+    },
+    {
+        "id": 83,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 444.37,
+        "dailyChangePercent": 3.59
+    },
+    {
+        "id": 84,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 2406.41,
+        "dailyChangePercent": 0.27
+    },
+    {
+        "id": 85,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 4167.36,
+        "dailyChangePercent": 4.25
+    },
+    {
+        "id": 86,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1646.89,
+        "dailyChangePercent": -1.35
+    },
+    {
+        "id": 87,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 4536.23,
+        "dailyChangePercent": 2.26
+    },
+    {
+        "id": 88,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 591.41,
+        "dailyChangePercent": 4.75
+    },
+    {
+        "id": 89,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 2484.73,
+        "dailyChangePercent": -0.41
+    },
+    {
+        "id": 90,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 4048.79,
+        "dailyChangePercent": 1.48
+    },
+    {
+        "id": 91,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 2146.69,
+        "dailyChangePercent": -3.84
+    },
+    {
+        "id": 92,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 1615.19,
+        "dailyChangePercent": 2.69
+    },
+    {
+        "id": 93,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 3129.16,
+        "dailyChangePercent": -2.24
+    },
+    {
+        "id": 94,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 1865.86,
+        "dailyChangePercent": 2.87
+    },
+    {
+        "id": 95,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 825.62,
+        "dailyChangePercent": -2.99
+    },
+    {
+        "id": 96,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 1201.48,
+        "dailyChangePercent": 3.51
+    },
+    {
+        "id": 97,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 385.68,
+        "dailyChangePercent": 1.08
+    },
+    {
+        "id": 98,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 2756.76,
+        "dailyChangePercent": 2.27
+    },
+    {
+        "id": 99,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 245.42,
+        "dailyChangePercent": -0.56
+    },
+    {
+        "id": 100,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 980.72,
+        "dailyChangePercent": -0.21
+    },
+    {
+        "id": 101,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 4173.95,
+        "dailyChangePercent": 2.43
+    },
+    {
+        "id": 102,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 1085.46,
+        "dailyChangePercent": -3.79
+    },
+    {
+        "id": 103,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 4246.46,
+        "dailyChangePercent": -4.98
+    },
+    {
+        "id": 104,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 3611.4,
+        "dailyChangePercent": -2.81
+    },
+    {
+        "id": 105,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 2491.29,
+        "dailyChangePercent": -1.43
+    },
+    {
+        "id": 106,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 2465.34,
+        "dailyChangePercent": -1.89
+    },
+    {
+        "id": 107,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 2864.95,
+        "dailyChangePercent": 1.9
+    },
+    {
+        "id": 108,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 2765.32,
+        "dailyChangePercent": -1.84
+    },
+    {
+        "id": 109,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2796.09,
+        "dailyChangePercent": -3.69
+    },
+    {
+        "id": 110,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 2216.19,
+        "dailyChangePercent": -1.38
+    },
+    {
+        "id": 111,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2999.51,
+        "dailyChangePercent": 2.39
+    },
+    {
+        "id": 112,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 1976.74,
+        "dailyChangePercent": -1.1
+    },
+    {
+        "id": 113,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1458.84,
+        "dailyChangePercent": 0.95
+    },
+    {
+        "id": 114,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1616.98,
+        "dailyChangePercent": 4.86
+    },
+    {
+        "id": 115,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 3418.85,
+        "dailyChangePercent": -0.05
+    },
+    {
+        "id": 116,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 4380.51,
+        "dailyChangePercent": 0.55
+    },
+    {
+        "id": 117,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 247.45,
+        "dailyChangePercent": 4.28
+    },
+    {
+        "id": 118,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 4610.2,
+        "dailyChangePercent": 2.3
+    },
+    {
+        "id": 119,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "crypto",
+        "currentPrice": 162.38,
+        "dailyChangePercent": 3.87
+    },
+    {
+        "id": 120,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 813.49,
+        "dailyChangePercent": 4.4
+    },
+    {
+        "id": 121,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 4634.73,
+        "dailyChangePercent": 0.63
+    },
+    {
+        "id": 122,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1311.36,
+        "dailyChangePercent": -1.64
+    },
+    {
+        "id": 123,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 4016.26,
+        "dailyChangePercent": -1.21
+    },
+    {
+        "id": 124,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 3768.15,
+        "dailyChangePercent": 1.08
+    },
+    {
+        "id": 125,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 3851.78,
+        "dailyChangePercent": 1.64
+    },
+    {
+        "id": 126,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 3556.05,
+        "dailyChangePercent": -4.53
+    },
+    {
+        "id": 127,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 3212.81,
+        "dailyChangePercent": -1.9
+    },
+    {
+        "id": 128,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1727.5,
+        "dailyChangePercent": -4.82
+    },
+    {
+        "id": 129,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 631.81,
+        "dailyChangePercent": -4.99
+    },
+    {
+        "id": 130,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 2476.57,
+        "dailyChangePercent": -4.39
+    },
+    {
+        "id": 131,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 3472.29,
+        "dailyChangePercent": -0.62
+    },
+    {
+        "id": 132,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 3459.13,
+        "dailyChangePercent": 4.71
+    },
+    {
+        "id": 133,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 1234.04,
+        "dailyChangePercent": 0.16
+    },
+    {
+        "id": 134,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 2768.63,
+        "dailyChangePercent": 3.51
+    },
+    {
+        "id": 135,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 4778.21,
+        "dailyChangePercent": -1.91
+    },
+    {
+        "id": 136,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 3350.22,
+        "dailyChangePercent": -1.76
+    },
+    {
+        "id": 137,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 4490.68,
+        "dailyChangePercent": 1.05
+    },
+    {
+        "id": 138,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 3622.97,
+        "dailyChangePercent": 4.06
+    },
+    {
+        "id": 139,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 156.35,
+        "dailyChangePercent": 3.15
+    },
+    {
+        "id": 140,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1895.59,
+        "dailyChangePercent": 0.54
+    },
+    {
+        "id": 141,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 3766.05,
+        "dailyChangePercent": 3.37
+    },
+    {
+        "id": 142,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 650.42,
+        "dailyChangePercent": -2.9
+    },
+    {
+        "id": 143,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1013.64,
+        "dailyChangePercent": 1.47
+    },
+    {
+        "id": 144,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 2130.2,
+        "dailyChangePercent": -4.06
+    },
+    {
+        "id": 145,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 3968.56,
+        "dailyChangePercent": 2.03
+    },
+    {
+        "id": 146,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2069.68,
+        "dailyChangePercent": -0.9
+    },
+    {
+        "id": 147,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 2590.49,
+        "dailyChangePercent": -4.47
+    },
+    {
+        "id": 148,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 1132.97,
+        "dailyChangePercent": 0.15
+    },
+    {
+        "id": 149,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 2994.08,
+        "dailyChangePercent": 0.95
+    },
+    {
+        "id": 150,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 2281.17,
+        "dailyChangePercent": 0.81
+    },
+    {
+        "id": 151,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 1707.55,
+        "dailyChangePercent": -2.21
+    },
+    {
+        "id": 152,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 2570.19,
+        "dailyChangePercent": 3.84
+    },
+    {
+        "id": 153,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 4395.67,
+        "dailyChangePercent": -2.75
+    },
+    {
+        "id": 154,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 4069.2,
+        "dailyChangePercent": 1.49
+    },
+    {
+        "id": 155,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 2342.24,
+        "dailyChangePercent": -3.52
+    },
+    {
+        "id": 156,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 1026.38,
+        "dailyChangePercent": -0.16
+    },
+    {
+        "id": 157,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 819.55,
+        "dailyChangePercent": 3.88
+    },
+    {
+        "id": 158,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 240.65,
+        "dailyChangePercent": -4.57
+    },
+    {
+        "id": 159,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 4566.93,
+        "dailyChangePercent": -3.21
+    },
+    {
+        "id": 160,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 2571.48,
+        "dailyChangePercent": -2.3
+    },
+    {
+        "id": 161,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2604.62,
+        "dailyChangePercent": 1.28
+    },
+    {
+        "id": 162,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2657.53,
+        "dailyChangePercent": 2.16
+    },
+    {
+        "id": 163,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 1948.55,
+        "dailyChangePercent": -3.25
+    },
+    {
+        "id": 164,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 4409.78,
+        "dailyChangePercent": 0.78
+    },
+    {
+        "id": 165,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 2980.17,
+        "dailyChangePercent": 4.18
+    },
+    {
+        "id": 166,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1102.49,
+        "dailyChangePercent": -4.69
+    },
+    {
+        "id": 167,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 4232.55,
+        "dailyChangePercent": -2.83
+    },
+    {
+        "id": 168,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 890.87,
+        "dailyChangePercent": -3.6
+    },
+    {
+        "id": 169,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 4958.87,
+        "dailyChangePercent": -2.21
+    },
+    {
+        "id": 170,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 61.99,
+        "dailyChangePercent": -3.4
+    },
+    {
+        "id": 171,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 408.58,
+        "dailyChangePercent": -4.96
+    },
+    {
+        "id": 172,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 3648.21,
+        "dailyChangePercent": 4.44
+    },
+    {
+        "id": 173,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 1752.33,
+        "dailyChangePercent": 0.57
+    },
+    {
+        "id": 174,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 2113.33,
+        "dailyChangePercent": 1.89
+    },
+    {
+        "id": 175,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 1471.49,
+        "dailyChangePercent": 3.69
+    },
+    {
+        "id": 176,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 3192.65,
+        "dailyChangePercent": -0.91
+    },
+    {
+        "id": 177,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 1043.59,
+        "dailyChangePercent": -1.23
+    },
+    {
+        "id": 178,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 3517.26,
+        "dailyChangePercent": 0.82
+    },
+    {
+        "id": 179,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1988.07,
+        "dailyChangePercent": 3.51
+    },
+    {
+        "id": 180,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 2294.02,
+        "dailyChangePercent": -4.81
+    },
+    {
+        "id": 181,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4742.07,
+        "dailyChangePercent": -4.24
+    },
+    {
+        "id": 182,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 37.78,
+        "dailyChangePercent": 0.38
+    },
+    {
+        "id": 183,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 225.45,
+        "dailyChangePercent": -3.48
+    },
+    {
+        "id": 184,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 440.94,
+        "dailyChangePercent": 0.92
+    },
+    {
+        "id": 185,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3006.81,
+        "dailyChangePercent": 4
+    },
+    {
+        "id": 186,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 1750.23,
+        "dailyChangePercent": 3.95
+    },
+    {
+        "id": 187,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 687.37,
+        "dailyChangePercent": -3
+    },
+    {
+        "id": 188,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 3934.59,
+        "dailyChangePercent": -3.59
+    },
+    {
+        "id": 189,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "crypto",
+        "currentPrice": 1087.58,
+        "dailyChangePercent": -2.13
+    },
+    {
+        "id": 190,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 1986.8,
+        "dailyChangePercent": 2.79
+    },
+    {
+        "id": 191,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2549.06,
+        "dailyChangePercent": 3.77
+    },
+    {
+        "id": 192,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 523.58,
+        "dailyChangePercent": 4.83
+    },
+    {
+        "id": 193,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 1501.15,
+        "dailyChangePercent": 3.4
+    },
+    {
+        "id": 194,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 1372.1,
+        "dailyChangePercent": 3.32
+    },
+    {
+        "id": 195,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 3131.9,
+        "dailyChangePercent": 2.67
+    },
+    {
+        "id": 196,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4016.54,
+        "dailyChangePercent": 1.52
+    },
+    {
+        "id": 197,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 2801.75,
+        "dailyChangePercent": 0.09
+    },
+    {
+        "id": 198,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 2420.99,
+        "dailyChangePercent": -4.78
+    },
+    {
+        "id": 199,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2026.69,
+        "dailyChangePercent": 1.97
+    },
+    {
+        "id": 200,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 133.89,
+        "dailyChangePercent": -3.68
+    },
+    {
+        "id": 201,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1028.26,
+        "dailyChangePercent": -1.79
+    },
+    {
+        "id": 202,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 4240.96,
+        "dailyChangePercent": 2.41
+    },
+    {
+        "id": 203,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1340.68,
+        "dailyChangePercent": 0.53
+    },
+    {
+        "id": 204,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 2127.66,
+        "dailyChangePercent": 4.45
+    },
+    {
+        "id": 205,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 4171.89,
+        "dailyChangePercent": 4.43
+    },
+    {
+        "id": 206,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 804.99,
+        "dailyChangePercent": -1.64
+    },
+    {
+        "id": 207,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 535.86,
+        "dailyChangePercent": 2.32
+    },
+    {
+        "id": 208,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 1697.75,
+        "dailyChangePercent": 1.1
+    },
+    {
+        "id": 209,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2110.57,
+        "dailyChangePercent": 3.39
+    },
+    {
+        "id": 210,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 1521.17,
+        "dailyChangePercent": 0.82
+    },
+    {
+        "id": 211,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 3934.88,
+        "dailyChangePercent": 4.8
+    },
+    {
+        "id": 212,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 1942.84,
+        "dailyChangePercent": -3.01
+    },
+    {
+        "id": 213,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 2527.27,
+        "dailyChangePercent": -0.52
+    },
+    {
+        "id": 214,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 3251.09,
+        "dailyChangePercent": 1.15
+    },
+    {
+        "id": 215,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 714.28,
+        "dailyChangePercent": -3.02
+    },
+    {
+        "id": 216,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 3260.27,
+        "dailyChangePercent": 2.91
+    },
+    {
+        "id": 217,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 4372.99,
+        "dailyChangePercent": 0.53
+    },
+    {
+        "id": 218,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 3318.89,
+        "dailyChangePercent": -4.09
+    },
+    {
+        "id": 219,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 2007.37,
+        "dailyChangePercent": -1.65
+    },
+    {
+        "id": 220,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 530.14,
+        "dailyChangePercent": -2.52
+    },
+    {
+        "id": 221,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2591.82,
+        "dailyChangePercent": -4.36
+    },
+    {
+        "id": 222,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 797.84,
+        "dailyChangePercent": -4.14
+    },
+    {
+        "id": 223,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 2787.73,
+        "dailyChangePercent": 0.51
+    },
+    {
+        "id": 224,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 2719.92,
+        "dailyChangePercent": -0.22
+    },
+    {
+        "id": 225,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4516.47,
+        "dailyChangePercent": -0.45
+    },
+    {
+        "id": 226,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2745.46,
+        "dailyChangePercent": -3.69
+    },
+    {
+        "id": 227,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 443.77,
+        "dailyChangePercent": 2.18
+    },
+    {
+        "id": 228,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 2352.29,
+        "dailyChangePercent": -2.54
+    },
+    {
+        "id": 229,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 1583.07,
+        "dailyChangePercent": 0.22
+    },
+    {
+        "id": 230,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 3684.67,
+        "dailyChangePercent": -3.46
+    },
+    {
+        "id": 231,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 3636.98,
+        "dailyChangePercent": 3.81
+    },
+    {
+        "id": 232,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 4249.78,
+        "dailyChangePercent": 4.92
+    },
+    {
+        "id": 233,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 2694.1,
+        "dailyChangePercent": -0.17
+    },
+    {
+        "id": 234,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 2875.06,
+        "dailyChangePercent": -1.36
+    },
+    {
+        "id": 235,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 530.99,
+        "dailyChangePercent": 4.55
+    },
+    {
+        "id": 236,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 3152.16,
+        "dailyChangePercent": 2.25
+    },
+    {
+        "id": 237,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 2143.65,
+        "dailyChangePercent": -4.76
+    },
+    {
+        "id": 238,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 4986.45,
+        "dailyChangePercent": -4.24
+    },
+    {
+        "id": 239,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 3356.58,
+        "dailyChangePercent": 0.86
+    },
+    {
+        "id": 240,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 4654.22,
+        "dailyChangePercent": -3.64
+    },
+    {
+        "id": 241,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 4869.41,
+        "dailyChangePercent": -0.74
+    },
+    {
+        "id": 242,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 1375.63,
+        "dailyChangePercent": 4.92
+    },
+    {
+        "id": 243,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 2755.19,
+        "dailyChangePercent": -0.17
+    },
+    {
+        "id": 244,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 1830.54,
+        "dailyChangePercent": 0.65
+    },
+    {
+        "id": 245,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 3983.2,
+        "dailyChangePercent": -2.79
+    },
+    {
+        "id": 246,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 2146.15,
+        "dailyChangePercent": -2.76
+    },
+    {
+        "id": 247,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 994.67,
+        "dailyChangePercent": -0.81
+    },
+    {
+        "id": 248,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 3513.49,
+        "dailyChangePercent": 2.18
+    },
+    {
+        "id": 249,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 4303.97,
+        "dailyChangePercent": 2.2
+    },
+    {
+        "id": 250,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 2846.1,
+        "dailyChangePercent": -2.38
+    },
+    {
+        "id": 251,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1939.59,
+        "dailyChangePercent": -2.64
+    },
+    {
+        "id": 252,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 3084.45,
+        "dailyChangePercent": -3.6
+    },
+    {
+        "id": 253,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 3721.52,
+        "dailyChangePercent": 0.81
+    },
+    {
+        "id": 254,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 201.44,
+        "dailyChangePercent": 2.87
+    },
+    {
+        "id": 255,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 4810.65,
+        "dailyChangePercent": -2.69
+    },
+    {
+        "id": 256,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 1013.22,
+        "dailyChangePercent": 0.49
+    },
+    {
+        "id": 257,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 1839.28,
+        "dailyChangePercent": 1.53
+    },
+    {
+        "id": 258,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 734.09,
+        "dailyChangePercent": 2.65
+    },
+    {
+        "id": 259,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 436.94,
+        "dailyChangePercent": -1.34
+    },
+    {
+        "id": 260,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 212.88,
+        "dailyChangePercent": -3.5
+    },
+    {
+        "id": 261,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3101.65,
+        "dailyChangePercent": 2.05
+    },
+    {
+        "id": 262,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 3856.16,
+        "dailyChangePercent": -0.15
+    },
+    {
+        "id": 263,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1532.92,
+        "dailyChangePercent": -4.59
+    },
+    {
+        "id": 264,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 1038.48,
+        "dailyChangePercent": -4.96
+    },
+    {
+        "id": 265,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 3607.4,
+        "dailyChangePercent": -1.24
+    },
+    {
+        "id": 266,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1131.16,
+        "dailyChangePercent": -4.39
+    },
+    {
+        "id": 267,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 1147.63,
+        "dailyChangePercent": 4.67
+    },
+    {
+        "id": 268,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 4965.34,
+        "dailyChangePercent": 1.64
+    },
+    {
+        "id": 269,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 4515.87,
+        "dailyChangePercent": 2.5
+    },
+    {
+        "id": 270,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 1843.5,
+        "dailyChangePercent": 3.54
+    },
+    {
+        "id": 271,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 2282.62,
+        "dailyChangePercent": 3
+    },
+    {
+        "id": 272,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 3409.11,
+        "dailyChangePercent": 1.14
+    },
+    {
+        "id": 273,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 3622.15,
+        "dailyChangePercent": 2.69
+    },
+    {
+        "id": 274,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2732.33,
+        "dailyChangePercent": -2.03
+    },
+    {
+        "id": 275,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 1088.5,
+        "dailyChangePercent": -3.46
+    },
+    {
+        "id": 276,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 3979.73,
+        "dailyChangePercent": 1.14
+    },
+    {
+        "id": 277,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 3303.97,
+        "dailyChangePercent": -0.86
+    },
+    {
+        "id": 278,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3982.19,
+        "dailyChangePercent": -4.35
+    },
+    {
+        "id": 279,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 2304.46,
+        "dailyChangePercent": 1.62
+    },
+    {
+        "id": 280,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 4020.19,
+        "dailyChangePercent": -3.8
+    },
+    {
+        "id": 281,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 2908.21,
+        "dailyChangePercent": 1.86
+    },
+    {
+        "id": 282,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 3022.05,
+        "dailyChangePercent": 0.26
+    },
+    {
+        "id": 283,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 3545.03,
+        "dailyChangePercent": 1.45
+    },
+    {
+        "id": 284,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 4154.74,
+        "dailyChangePercent": -2.36
+    },
+    {
+        "id": 285,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 33.29,
+        "dailyChangePercent": -2.92
+    },
+    {
+        "id": 286,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 2599.83,
+        "dailyChangePercent": -3.5
+    },
+    {
+        "id": 287,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 4376.22,
+        "dailyChangePercent": 2.85
+    },
+    {
+        "id": 288,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 4802.37,
+        "dailyChangePercent": -3.52
+    },
+    {
+        "id": 289,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 3610.5,
+        "dailyChangePercent": -2.97
+    },
+    {
+        "id": 290,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 1781.95,
+        "dailyChangePercent": 1
+    },
+    {
+        "id": 291,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 3288.75,
+        "dailyChangePercent": 1.34
+    },
+    {
+        "id": 292,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 5008.26,
+        "dailyChangePercent": 1.26
+    },
+    {
+        "id": 293,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2124.63,
+        "dailyChangePercent": -3.1
+    },
+    {
+        "id": 294,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 1554.21,
+        "dailyChangePercent": 0.15
+    },
+    {
+        "id": 295,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 872.7,
+        "dailyChangePercent": 4.49
+    },
+    {
+        "id": 296,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "crypto",
+        "currentPrice": 2688.66,
+        "dailyChangePercent": -0.58
+    },
+    {
+        "id": 297,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 135.89,
+        "dailyChangePercent": -1.94
+    },
+    {
+        "id": 298,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 4397.65,
+        "dailyChangePercent": -1.85
+    },
+    {
+        "id": 299,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 761.94,
+        "dailyChangePercent": 1.49
+    },
+    {
+        "id": 300,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1854.45,
+        "dailyChangePercent": -1.2
+    },
+    {
+        "id": 301,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 4323.69,
+        "dailyChangePercent": -1.59
+    },
+    {
+        "id": 302,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 2024.33,
+        "dailyChangePercent": -4.15
+    },
+    {
+        "id": 303,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 736.37,
+        "dailyChangePercent": -3.41
+    },
+    {
+        "id": 304,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 4274.72,
+        "dailyChangePercent": -0.12
+    },
+    {
+        "id": 305,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 3604.93,
+        "dailyChangePercent": -0.89
+    },
+    {
+        "id": 306,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 2992.45,
+        "dailyChangePercent": -3.93
+    },
+    {
+        "id": 307,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 2969.5,
+        "dailyChangePercent": 0.68
+    },
+    {
+        "id": 308,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 310.72,
+        "dailyChangePercent": -3.14
+    },
+    {
+        "id": 309,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 2902.17,
+        "dailyChangePercent": -1.92
+    },
+    {
+        "id": 310,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 4953.2,
+        "dailyChangePercent": -3.42
+    },
+    {
+        "id": 311,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 4989.57,
+        "dailyChangePercent": -2.13
+    },
+    {
+        "id": 312,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 222.35,
+        "dailyChangePercent": 3.32
+    },
+    {
+        "id": 313,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 3727.35,
+        "dailyChangePercent": -0.85
+    },
+    {
+        "id": 314,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 2169.86,
+        "dailyChangePercent": 1.61
+    },
+    {
+        "id": 315,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 1061.7,
+        "dailyChangePercent": -3.52
+    },
+    {
+        "id": 316,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 1693.86,
+        "dailyChangePercent": 1.76
+    },
+    {
+        "id": 317,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 3328.41,
+        "dailyChangePercent": -1.81
+    },
+    {
+        "id": 318,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 415.22,
+        "dailyChangePercent": 1.6
+    },
+    {
+        "id": 319,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 4858.35,
+        "dailyChangePercent": 2.75
+    },
+    {
+        "id": 320,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 2372.63,
+        "dailyChangePercent": 1.02
+    },
+    {
+        "id": 321,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 4887.43,
+        "dailyChangePercent": 2.17
+    },
+    {
+        "id": 322,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 199.65,
+        "dailyChangePercent": -2.48
+    },
+    {
+        "id": 323,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 2319.75,
+        "dailyChangePercent": -0.33
+    },
+    {
+        "id": 324,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 440.16,
+        "dailyChangePercent": -4.02
+    },
+    {
+        "id": 325,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 2676.12,
+        "dailyChangePercent": -3.71
+    },
+    {
+        "id": 326,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 729.38,
+        "dailyChangePercent": 4.84
+    },
+    {
+        "id": 327,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1842.4,
+        "dailyChangePercent": -4.07
+    },
+    {
+        "id": 328,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 4627.12,
+        "dailyChangePercent": -1.21
+    },
+    {
+        "id": 329,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 2760.28,
+        "dailyChangePercent": 2.83
+    },
+    {
+        "id": 330,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 2932.26,
+        "dailyChangePercent": -1.4
+    },
+    {
+        "id": 331,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4994.93,
+        "dailyChangePercent": 1.52
+    },
+    {
+        "id": 332,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 2128.92,
+        "dailyChangePercent": 3.28
+    },
+    {
+        "id": 333,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3892.56,
+        "dailyChangePercent": -1.79
+    },
+    {
+        "id": 334,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "crypto",
+        "currentPrice": 1935.03,
+        "dailyChangePercent": -4.11
+    },
+    {
+        "id": 335,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 3916.05,
+        "dailyChangePercent": 1.22
+    },
+    {
+        "id": 336,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 4304.47,
+        "dailyChangePercent": -3.66
+    },
+    {
+        "id": 337,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 259.95,
+        "dailyChangePercent": -4.91
+    },
+    {
+        "id": 338,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 2924.93,
+        "dailyChangePercent": -1.66
+    },
+    {
+        "id": 339,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 417.35,
+        "dailyChangePercent": -2.16
+    },
+    {
+        "id": 340,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 2215.06,
+        "dailyChangePercent": 4.51
+    },
+    {
+        "id": 341,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 3920.22,
+        "dailyChangePercent": 2.61
+    },
+    {
+        "id": 342,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 2302.36,
+        "dailyChangePercent": 0.12
+    },
+    {
+        "id": 343,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 4640.9,
+        "dailyChangePercent": 4.89
+    },
+    {
+        "id": 344,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 3707.73,
+        "dailyChangePercent": -4.44
+    },
+    {
+        "id": 345,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 2232.1,
+        "dailyChangePercent": 1.64
+    },
+    {
+        "id": 346,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 3634.09,
+        "dailyChangePercent": -1.3
+    },
+    {
+        "id": 347,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 4983.33,
+        "dailyChangePercent": -1.87
+    },
+    {
+        "id": 348,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 1032.96,
+        "dailyChangePercent": 3.35
+    },
+    {
+        "id": 349,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "crypto",
+        "currentPrice": 1356.13,
+        "dailyChangePercent": 3.11
+    },
+    {
+        "id": 350,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 4895.34,
+        "dailyChangePercent": -4.1
+    },
+    {
+        "id": 351,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 2264.69,
+        "dailyChangePercent": 1.87
+    },
+    {
+        "id": 352,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 2721.84,
+        "dailyChangePercent": 0.81
+    },
+    {
+        "id": 353,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2103.58,
+        "dailyChangePercent": 4.21
+    },
+    {
+        "id": 354,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 1729.83,
+        "dailyChangePercent": -1.06
+    },
+    {
+        "id": 355,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 708.1,
+        "dailyChangePercent": 1.95
+    },
+    {
+        "id": 356,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 656.53,
+        "dailyChangePercent": -0.37
+    },
+    {
+        "id": 357,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 1605.29,
+        "dailyChangePercent": -0.93
+    },
+    {
+        "id": 358,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 1685.29,
+        "dailyChangePercent": -3.08
+    },
+    {
+        "id": 359,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 1900.33,
+        "dailyChangePercent": 2.1
+    },
+    {
+        "id": 360,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 836.59,
+        "dailyChangePercent": -0.82
+    },
+    {
+        "id": 361,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 291.26,
+        "dailyChangePercent": 0.23
+    },
+    {
+        "id": 362,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 2491.33,
+        "dailyChangePercent": -3
+    },
+    {
+        "id": 363,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 1959.62,
+        "dailyChangePercent": 2.76
+    },
+    {
+        "id": 364,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 4599.69,
+        "dailyChangePercent": 2.53
+    },
+    {
+        "id": 365,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 3023.09,
+        "dailyChangePercent": -4.57
+    },
+    {
+        "id": 366,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 2176.24,
+        "dailyChangePercent": -3.37
+    },
+    {
+        "id": 367,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 1778.68,
+        "dailyChangePercent": 4.39
+    },
+    {
+        "id": 368,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 1446.01,
+        "dailyChangePercent": 0.83
+    },
+    {
+        "id": 369,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 2912.66,
+        "dailyChangePercent": 1.9
+    },
+    {
+        "id": 370,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "crypto",
+        "currentPrice": 1826.34,
+        "dailyChangePercent": 4.17
+    },
+    {
+        "id": 371,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 3133.16,
+        "dailyChangePercent": 2.57
+    },
+    {
+        "id": 372,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 517.9,
+        "dailyChangePercent": 4.38
+    },
+    {
+        "id": 373,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 1754.36,
+        "dailyChangePercent": 1.06
+    },
+    {
+        "id": 374,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 2010.99,
+        "dailyChangePercent": -0.44
+    },
+    {
+        "id": 375,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 447.89,
+        "dailyChangePercent": 0.34
+    },
+    {
+        "id": 376,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 1350.95,
+        "dailyChangePercent": -1.87
+    },
+    {
+        "id": 377,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 3350.34,
+        "dailyChangePercent": 1.71
+    },
+    {
+        "id": 378,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 1655.27,
+        "dailyChangePercent": -0.43
+    },
+    {
+        "id": 379,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 1252.24,
+        "dailyChangePercent": -4.48
+    },
+    {
+        "id": 380,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 129.75,
+        "dailyChangePercent": 4.63
+    },
+    {
+        "id": 381,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 2100.64,
+        "dailyChangePercent": 4.1
+    },
+    {
+        "id": 382,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 3489.24,
+        "dailyChangePercent": 0.1
+    },
+    {
+        "id": 383,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 1485.31,
+        "dailyChangePercent": 3.77
+    },
+    {
+        "id": 384,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 2809.06,
+        "dailyChangePercent": 3.27
+    },
+    {
+        "id": 385,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 264.59,
+        "dailyChangePercent": -0.72
+    },
+    {
+        "id": 386,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3028.46,
+        "dailyChangePercent": -0.55
+    },
+    {
+        "id": 387,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 3188.52,
+        "dailyChangePercent": -4.02
+    },
+    {
+        "id": 388,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 318.56,
+        "dailyChangePercent": -4.68
+    },
+    {
+        "id": 389,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2281.83,
+        "dailyChangePercent": 3.83
+    },
+    {
+        "id": 390,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 4828.32,
+        "dailyChangePercent": 2.72
+    },
+    {
+        "id": 391,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 704.77,
+        "dailyChangePercent": -3.55
+    },
+    {
+        "id": 392,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 4986.42,
+        "dailyChangePercent": -1.04
+    },
+    {
+        "id": 393,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 3126.69,
+        "dailyChangePercent": 0.43
+    },
+    {
+        "id": 394,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 1940.48,
+        "dailyChangePercent": -1.96
+    },
+    {
+        "id": 395,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 4417.89,
+        "dailyChangePercent": 1.56
+    },
+    {
+        "id": 396,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 147.99,
+        "dailyChangePercent": 1.72
+    },
+    {
+        "id": 397,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 4520.16,
+        "dailyChangePercent": 0.62
+    },
+    {
+        "id": 398,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 398.39,
+        "dailyChangePercent": 1.75
+    },
+    {
+        "id": 399,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 3444.43,
+        "dailyChangePercent": -3.78
+    },
+    {
+        "id": 400,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 3152.36,
+        "dailyChangePercent": 1.37
+    },
+    {
+        "id": 401,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 3425.86,
+        "dailyChangePercent": 4.58
+    },
+    {
+        "id": 402,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 1825.56,
+        "dailyChangePercent": 2.27
+    },
+    {
+        "id": 403,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 4597.78,
+        "dailyChangePercent": -4.56
+    },
+    {
+        "id": 404,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 4414.25,
+        "dailyChangePercent": -2.43
+    },
+    {
+        "id": 405,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 2714.55,
+        "dailyChangePercent": -2.75
+    },
+    {
+        "id": 406,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 2346.44,
+        "dailyChangePercent": -2.43
+    },
+    {
+        "id": 407,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 934.68,
+        "dailyChangePercent": 1.9
+    },
+    {
+        "id": 408,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 1331.79,
+        "dailyChangePercent": -0.08
+    },
+    {
+        "id": 409,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 4718.12,
+        "dailyChangePercent": -2.03
+    },
+    {
+        "id": 410,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "crypto",
+        "currentPrice": 2214.93,
+        "dailyChangePercent": 4.23
+    },
+    {
+        "id": 411,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 4404.6,
+        "dailyChangePercent": 1.05
+    },
+    {
+        "id": 412,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 1917.48,
+        "dailyChangePercent": -2.92
+    },
+    {
+        "id": 413,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 2274.69,
+        "dailyChangePercent": 1.23
+    },
+    {
+        "id": 414,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 3611.72,
+        "dailyChangePercent": -0.35
+    },
+    {
+        "id": 415,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 4313.22,
+        "dailyChangePercent": -1.75
+    },
+    {
+        "id": 416,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 3651.05,
+        "dailyChangePercent": -0.51
+    },
+    {
+        "id": 417,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 5003.2,
+        "dailyChangePercent": 3.56
+    },
+    {
+        "id": 418,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 2075.2,
+        "dailyChangePercent": -3.03
+    },
+    {
+        "id": 419,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 3690.9,
+        "dailyChangePercent": -4.68
+    },
+    {
+        "id": 420,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "stock",
+        "currentPrice": 3119.05,
+        "dailyChangePercent": 2.58
+    },
+    {
+        "id": 421,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 4520.36,
+        "dailyChangePercent": -2.09
+    },
+    {
+        "id": 422,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 2495.82,
+        "dailyChangePercent": -3.94
+    },
+    {
+        "id": 423,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1105.03,
+        "dailyChangePercent": -3.14
+    },
+    {
+        "id": 424,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 685.53,
+        "dailyChangePercent": 2.8
+    },
+    {
+        "id": 425,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 424.11,
+        "dailyChangePercent": -1.81
+    },
+    {
+        "id": 426,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 392.63,
+        "dailyChangePercent": -4.61
+    },
+    {
+        "id": 427,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 515.12,
+        "dailyChangePercent": 3.78
+    },
+    {
+        "id": 428,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 2333.52,
+        "dailyChangePercent": -0.82
+    },
+    {
+        "id": 429,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 395.73,
+        "dailyChangePercent": 0.96
+    },
+    {
+        "id": 430,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "crypto",
+        "currentPrice": 1385.22,
+        "dailyChangePercent": 2.52
+    },
+    {
+        "id": 431,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 2719.51,
+        "dailyChangePercent": -0.83
+    },
+    {
+        "id": 432,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 869.91,
+        "dailyChangePercent": -1.73
+    },
+    {
+        "id": 433,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 3184.89,
+        "dailyChangePercent": -4.42
+    },
+    {
+        "id": 434,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 3836.62,
+        "dailyChangePercent": 2.63
+    },
+    {
+        "id": 435,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 4595.63,
+        "dailyChangePercent": -4.31
+    },
+    {
+        "id": 436,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 818.37,
+        "dailyChangePercent": -3.35
+    },
+    {
+        "id": 437,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1655.44,
+        "dailyChangePercent": -1.16
+    },
+    {
+        "id": 438,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 3034.91,
+        "dailyChangePercent": -0.51
+    },
+    {
+        "id": 439,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 575.6,
+        "dailyChangePercent": 1.61
+    },
+    {
+        "id": 440,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "stock",
+        "currentPrice": 1268.08,
+        "dailyChangePercent": -4.71
+    },
+    {
+        "id": 441,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 1498.74,
+        "dailyChangePercent": 0.4
+    },
+    {
+        "id": 442,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 4955.96,
+        "dailyChangePercent": -1.29
+    },
+    {
+        "id": 443,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 4122.99,
+        "dailyChangePercent": 4.88
+    },
+    {
+        "id": 444,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 2496.69,
+        "dailyChangePercent": -0.05
+    },
+    {
+        "id": 445,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 600.11,
+        "dailyChangePercent": 0.48
+    },
+    {
+        "id": 446,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2886.95,
+        "dailyChangePercent": -2.37
+    },
+    {
+        "id": 447,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 3856.52,
+        "dailyChangePercent": -1.56
+    },
+    {
+        "id": 448,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "crypto",
+        "currentPrice": 4454.99,
+        "dailyChangePercent": 3.35
+    },
+    {
+        "id": 449,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "stock",
+        "currentPrice": 3245.98,
+        "dailyChangePercent": -0.37
+    },
+    {
+        "id": 450,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1932.02,
+        "dailyChangePercent": 0.05
+    },
+    {
+        "id": 451,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 1378.57,
+        "dailyChangePercent": -4.8
+    },
+    {
+        "id": 452,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 3730.69,
+        "dailyChangePercent": -1.31
+    },
+    {
+        "id": 453,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "crypto",
+        "currentPrice": 4249.67,
+        "dailyChangePercent": 4.9
+    },
+    {
+        "id": 454,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 2448.37,
+        "dailyChangePercent": -4.76
+    },
+    {
+        "id": 455,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 1110.81,
+        "dailyChangePercent": 1.16
+    },
+    {
+        "id": 456,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 3981.53,
+        "dailyChangePercent": 2.56
+    },
+    {
+        "id": 457,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "stock",
+        "currentPrice": 2191.79,
+        "dailyChangePercent": -3.2
+    },
+    {
+        "id": 458,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 2395.95,
+        "dailyChangePercent": 2.69
+    },
+    {
+        "id": 459,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "stock",
+        "currentPrice": 1317.21,
+        "dailyChangePercent": -3.88
+    },
+    {
+        "id": 460,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 4573.36,
+        "dailyChangePercent": -0.18
+    },
+    {
+        "id": 461,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 2431.27,
+        "dailyChangePercent": -3.18
+    },
+    {
+        "id": 462,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "stock",
+        "currentPrice": 3397.51,
+        "dailyChangePercent": 2.49
+    },
+    {
+        "id": 463,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 485.95,
+        "dailyChangePercent": -2.84
+    },
+    {
+        "id": 464,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "crypto",
+        "currentPrice": 4197.22,
+        "dailyChangePercent": 3.61
+    },
+    {
+        "id": 465,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 605.49,
+        "dailyChangePercent": 3.73
+    },
+    {
+        "id": 466,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 3022.63,
+        "dailyChangePercent": 0.23
+    },
+    {
+        "id": 467,
+        "name": "Solana",
+        "symbol": "S",
+        "type": "crypto",
+        "currentPrice": 363.14,
+        "dailyChangePercent": -4.21
+    },
+    {
+        "id": 468,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 3835.02,
+        "dailyChangePercent": 1.32
+    },
+    {
+        "id": 469,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "stock",
+        "currentPrice": 2021.4,
+        "dailyChangePercent": -0.01
+    },
+    {
+        "id": 470,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 3101.98,
+        "dailyChangePercent": 4.96
+    },
+    {
+        "id": 471,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 2306.84,
+        "dailyChangePercent": -4.96
+    },
+    {
+        "id": 472,
+        "name": "Nvidia Corporation",
+        "symbol": "NC",
+        "type": "stock",
+        "currentPrice": 2632.85,
+        "dailyChangePercent": -2.22
+    },
+    {
+        "id": 473,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 149.87,
+        "dailyChangePercent": -0.79
+    },
+    {
+        "id": 474,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "crypto",
+        "currentPrice": 1498.1,
+        "dailyChangePercent": 1.1
+    },
+    {
+        "id": 475,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "stock",
+        "currentPrice": 4273.96,
+        "dailyChangePercent": -2.36
+    },
+    {
+        "id": 476,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 3696.19,
+        "dailyChangePercent": 0.61
+    },
+    {
+        "id": 477,
+        "name": "PayPal Holdings",
+        "symbol": "PH",
+        "type": "crypto",
+        "currentPrice": 4434.71,
+        "dailyChangePercent": -0.66
+    },
+    {
+        "id": 478,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 3109.7,
+        "dailyChangePercent": -0.87
+    },
+    {
+        "id": 479,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 3259.68,
+        "dailyChangePercent": -3.25
+    },
+    {
+        "id": 480,
+        "name": "Alphabet Inc.",
+        "symbol": "AI",
+        "type": "stock",
+        "currentPrice": 2144.39,
+        "dailyChangePercent": 4.95
+    },
+    {
+        "id": 481,
+        "name": "Microsoft Corporation",
+        "symbol": "MC",
+        "type": "crypto",
+        "currentPrice": 565.66,
+        "dailyChangePercent": 2.35
+    },
+    {
+        "id": 482,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 2266.7,
+        "dailyChangePercent": 3.3
+    },
+    {
+        "id": 483,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "crypto",
+        "currentPrice": 810.22,
+        "dailyChangePercent": -2.69
+    },
+    {
+        "id": 484,
+        "name": "Netflix Inc.",
+        "symbol": "NI",
+        "type": "stock",
+        "currentPrice": 2700.19,
+        "dailyChangePercent": 0.61
+    },
+    {
+        "id": 485,
+        "name": "Cardano",
+        "symbol": "C",
+        "type": "crypto",
+        "currentPrice": 3935.85,
+        "dailyChangePercent": 1.2
+    },
+    {
+        "id": 486,
+        "name": "Tesla Inc.",
+        "symbol": "TI",
+        "type": "stock",
+        "currentPrice": 170.58,
+        "dailyChangePercent": -3.96
+    },
+    {
+        "id": 487,
+        "name": "Bitcoin",
+        "symbol": "B",
+        "type": "stock",
+        "currentPrice": 2007.84,
+        "dailyChangePercent": -2.58
+    },
+    {
+        "id": 488,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 462.58,
+        "dailyChangePercent": -2.68
+    },
+    {
+        "id": 489,
+        "name": "Ethereum",
+        "symbol": "E",
+        "type": "crypto",
+        "currentPrice": 3824.03,
+        "dailyChangePercent": 0.63
+    },
+    {
+        "id": 490,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 534.26,
+        "dailyChangePercent": 1.29
+    },
+    {
+        "id": 491,
+        "name": "Twitter Inc.",
+        "symbol": "TI",
+        "type": "crypto",
+        "currentPrice": 841.95,
+        "dailyChangePercent": 0.3
+    },
+    {
+        "id": 492,
+        "name": "Facebook Inc.",
+        "symbol": "FI",
+        "type": "crypto",
+        "currentPrice": 789.98,
+        "dailyChangePercent": -2.58
+    },
+    {
+        "id": 493,
+        "name": "Litecoin",
+        "symbol": "L",
+        "type": "crypto",
+        "currentPrice": 871.98,
+        "dailyChangePercent": 1.67
+    },
+    {
+        "id": 494,
+        "name": "IBM",
+        "symbol": "I",
+        "type": "stock",
+        "currentPrice": 3433.75,
+        "dailyChangePercent": 0.36
+    },
+    {
+        "id": 495,
+        "name": "Shopify Inc.",
+        "symbol": "SI",
+        "type": "crypto",
+        "currentPrice": 984.23,
+        "dailyChangePercent": -0.13
+    },
+    {
+        "id": 496,
+        "name": "Amazon.com Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 910.66,
+        "dailyChangePercent": -2.97
+    },
+    {
+        "id": 497,
+        "name": "Apple Inc.",
+        "symbol": "AI",
+        "type": "crypto",
+        "currentPrice": 661.54,
+        "dailyChangePercent": 1.44
+    },
+    {
+        "id": 498,
+        "name": "Intel Corporation",
+        "symbol": "IC",
+        "type": "stock",
+        "currentPrice": 2153.45,
+        "dailyChangePercent": 0.78
+    },
+    {
+        "id": 499,
+        "name": "XRP",
+        "symbol": "X",
+        "type": "stock",
+        "currentPrice": 4056.31,
+        "dailyChangePercent": -4.51
+    },
+    {
+        "id": 500,
+        "name": "Polkadot",
+        "symbol": "P",
+        "type": "stock",
+        "currentPrice": 555.28,
+        "dailyChangePercent": -0.63
+    }
+]

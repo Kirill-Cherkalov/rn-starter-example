@@ -1,18 +1,18 @@
-import { useMemo, useCallback, useState } from 'react';
+import { useCallback, useMemo, useState } from "react";
 
-import type { Assets } from 'src/shared/types/assets';
+import type { Assets } from "src/shared/types/assets";
 
-import { useAssetsQuery } from './assets.repository';
-import { useAssetsStore } from './assets.store';
+import { useAssetsQuery } from "./assets.repository";
+import { useAssetsStore } from "./assets.store";
 
-const collator = new Intl.Collator('en');
+const collator = new Intl.Collator("en");
 
 const applyFilters = (
   ids: number[],
   staticAssetsData: Record<number, Assets.StaticAssetData>,
   filters: Assets.Filters,
 ): number[] => {
-  if (filters.performance === 'all' && filters.assetType === 'all') {
+  if (filters.performance === "all" && filters.assetType === "all") {
     return ids;
   }
 
@@ -20,16 +20,16 @@ const applyFilters = (
     const asset = staticAssetsData[id];
     const checks: boolean[] = [];
 
-    if (filters.performance === 'gainers') {
+    if (filters.performance === "gainers") {
       checks.push(asset.dailyChangePercent > 0);
-    } else if (filters.performance === 'losers') {
+    } else if (filters.performance === "losers") {
       checks.push(asset.dailyChangePercent < 0);
     }
 
-    if (filters.assetType === 'crypto') {
-      checks.push(asset.type === 'crypto');
-    } else if (filters.assetType === 'stock') {
-      checks.push(asset.type === 'stock');
+    if (filters.assetType === "crypto") {
+      checks.push(asset.type === "crypto");
+    } else if (filters.assetType === "stock") {
+      checks.push(asset.type === "stock");
     }
 
     return checks.length === 0 || checks.every(Boolean);
@@ -43,14 +43,21 @@ const applySorting = (
 ): number[] => {
   if (!sort) return ids;
 
-  const dir = sort.direction === 'asc' ? 1 : -1;
+  const dir = sort.direction === "asc" ? 1 : -1;
   const sorted = [...ids];
 
-  if (sort.by === 'name') {
-    sorted.sort((a, b) => dir * collator.compare(staticAssetsData[a].name, staticAssetsData[b].name));
-  } else if (sort.by === 'dpc') {
+  if (sort.by === "name") {
     sorted.sort(
-      (a, b) => dir * (staticAssetsData[a].dailyChangePercent - staticAssetsData[b].dailyChangePercent),
+      (a, b) =>
+        dir *
+        collator.compare(staticAssetsData[a].name, staticAssetsData[b].name),
+    );
+  } else if (sort.by === "dpc") {
+    sorted.sort(
+      (a, b) =>
+        dir *
+        (staticAssetsData[a].dailyChangePercent -
+          staticAssetsData[b].dailyChangePercent),
     );
   }
 
@@ -69,7 +76,10 @@ export const useFilteredAssetIds = () => {
   }, [data, filters, sort]);
 };
 
-export const useSimilarAssetIds = (assetId: number, sortState: Assets.SortState) => {
+export const useSimilarAssetIds = (
+  assetId: number,
+  sortState: Assets.SortState,
+) => {
   const { data } = useAssetsQuery();
 
   return useMemo(() => {
@@ -110,9 +120,12 @@ export const useAssetSort = (initialSort: Assets.SortState = null) => {
   const handleSortChange = useCallback((sortBy: Assets.SortBy) => {
     setSort((prev) => {
       if (prev?.by === sortBy) {
-        return { ...prev, direction: prev.direction === 'asc' ? 'desc' : 'asc' };
+        return {
+          ...prev,
+          direction: prev.direction === "asc" ? "desc" : "asc",
+        };
       }
-      return { by: sortBy, direction: 'asc' };
+      return { by: sortBy, direction: "asc" };
     });
   }, []);
 

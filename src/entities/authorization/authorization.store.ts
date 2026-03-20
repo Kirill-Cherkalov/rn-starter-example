@@ -41,5 +41,6 @@ export const useAuthStore = create<AuthStore>()(
         })),
       },
     ),
+    { enabled: true, name: "auth-storage" },
   ),
 );

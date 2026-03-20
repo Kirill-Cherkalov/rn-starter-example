@@ -2,8 +2,9 @@
 // export { useSignInMutation, useVerifyTokenQuery } from './authorization.repository';
 export {
   // useAuthStatus,
-  useBootstrapAuth,
+  // useBootstrapAuth,
   // useIsAuthorized,
+  useAuthStore,
   useSignIn,
   useSignOut
 } from "./authorization.service";

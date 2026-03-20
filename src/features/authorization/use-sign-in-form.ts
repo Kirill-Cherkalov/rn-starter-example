@@ -33,6 +33,7 @@ export const useSignInForm = () => {
   const onSubmit = (data: FormData) => {
     console.log("onSubmit", data);
     console.log(data);
+    signIn(data);
   };
 
   return {

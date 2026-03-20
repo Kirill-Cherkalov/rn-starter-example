@@ -1,21 +1,27 @@
 import { Stack } from "expo-router";
 import { StatusBar } from "expo-status-bar";
-import { useBootstrapAuth } from "src/entities/authorization";
+import { useAuthStore } from "src/entities/authorization";
 
 import { AppProviders } from "src/providers/app-providers";
+import { AuthUserContext } from "src/shared/contexts/auth-user-context";
 
 export default function RootLayout() {
-  const { isAuthorized } = useBootstrapAuth();
+  const { token, userId } = useAuthStore();
 
-  console.log("AppLayout", { isAuthorized });
+  const isAuthorized = Boolean(token && userId);
 
   return (
     <AppProviders>
       <StatusBar style="auto" />
       <Stack screenOptions={{ headerShown: false }}>
-        <Stack.Protected guard={isAuthorized}>
-          <Stack.Screen name="(tabs)" />
-        </Stack.Protected>
+        <AuthUserContext.Provider
+          value={{ userId: userId ?? "", token: token ?? "" }}
+        >
+          <Stack.Protected guard={isAuthorized}>
+            <Stack.Screen name="(tabs)" />
+          </Stack.Protected>
+        </AuthUserContext.Provider>
+
         <Stack.Protected guard={!isAuthorized}>
           <Stack.Screen name="(auth)" />
         </Stack.Protected>

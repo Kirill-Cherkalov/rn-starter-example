@@ -1,12 +1,9 @@
 import { useQuery } from "@tanstack/react-query";
 
+import { useAuthUserContext } from "src/shared/contexts/auth-user-context";
 import { createAssetsQueryOptions } from "src/shared/queryOptions/create-assets-query-options";
 
-type Props = {
-  userId: string;
-  token: string;
-};
-
-export const useAssetsQuery = ({ token }: Props) => {
+export const useAssetsQuery = () => {
+  const { token } = useAuthUserContext();
   return useQuery(createAssetsQueryOptions(token));
 };
