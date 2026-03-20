@@ -1,7 +1,7 @@
-import { create } from "zustand";
-import { createJSONStorage, devtools, persist } from "zustand/middleware";
-
+import { devtools as devtoolsExpo } from "@csark0812/zustand-expo-devtools";
 import type { AuthData } from "src/shared/types/auth";
+import { create } from "zustand";
+import { createJSONStorage, persist } from "zustand/middleware";
 
 import { deleteItemAsync, getItem, setItem } from "expo-secure-store";
 
@@ -19,18 +19,14 @@ const initialState: AuthData.AuthState = {
 };
 
 export const useAuthStore = create<AuthStore>()(
-  devtools(
+  devtoolsExpo(
     persist(
       (set) => ({
         ...initialState,
         setAuth: ({ token, userId }) =>
-          set({ status: "authorized", token, userId }, false, "setAuth"),
+          set({ status: "authorized", token, userId }),
         clearAuth: () =>
-          set(
-            { status: "non-authorized", token: null, userId: null },
-            false,
-            "clearAuth",
-          ),
+          set({ status: "non-authorized", token: null, userId: null }),
       }),
       {
         name: "auth-storage",

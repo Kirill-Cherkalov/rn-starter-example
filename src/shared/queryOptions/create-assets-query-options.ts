@@ -18,7 +18,7 @@ export const createAssetsQueryOptions = (
     queryKey: assetsKeys.list(),
     // queryFn: () => apiClient.get<Assets.Asset[]>("/assets", { token }),
     queryFn: () => Promise.resolve(initialAssets as Assets.Asset[]),
-    refetchInterval: 1000,
+    // refetchInterval: 1000,
     retry: 2,
     retryDelay: 1000,
     select: normalizeAssets,

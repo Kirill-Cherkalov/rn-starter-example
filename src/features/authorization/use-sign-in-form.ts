@@ -31,8 +31,6 @@ export const useSignInForm = () => {
     resolver: arktypeResolver(schema),
   });
   const onSubmit = (data: FormData) => {
-    console.log("onSubmit", data);
-    console.log(data);
     signIn(data);
   };
 
