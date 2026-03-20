@@ -1,1 +1,1 @@
-export * from "./assets-item";
+export * from './assets-item';

@@ -1,1 +1,1 @@
-export * from "./user-profile-screen";
+export * from './user-profile-screen';

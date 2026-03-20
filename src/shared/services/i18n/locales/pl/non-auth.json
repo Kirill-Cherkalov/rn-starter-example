@@ -1,7 +1,7 @@
 {
-  "sign-in-screen": {
-    "title": "Zaloguj Się",
-    "email": "Email",
-    "password": "Hasło"
-  }
+    "sign-in-screen": {
+        "title": "Zaloguj Się",
+        "email": "Email",
+        "password": "Hasło"
+    }
 }

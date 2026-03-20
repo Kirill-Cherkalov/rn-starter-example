@@ -1,1 +1,1 @@
-export * from "./assets-list-screen";
+export * from './assets-list-screen';
