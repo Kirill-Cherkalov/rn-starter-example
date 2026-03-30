@@ -1,5 +1,3 @@
-// import { useAuthStore } from "src/entities/authorization/authorization.store";
-
 const BASE_URL = 'https://api.example.com';
 
 type RequestOptions = Omit<RequestInit, 'body'> & {

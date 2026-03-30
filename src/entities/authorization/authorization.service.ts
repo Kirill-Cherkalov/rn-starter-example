@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 
-import { createSignInMutationOptions } from 'src/shared/queryOptions/create-auth-query-options';
+import { createSignInMutationOptions } from 'src/shared/query-options/create-auth-query-options';
 import type { SignInCredentials } from 'src/shared/types/auth';
 
 import { useAuthStore } from './authorization.store';

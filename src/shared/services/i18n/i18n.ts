@@ -30,7 +30,7 @@ i18n.use(initReactI18next).init({
     interpolation: {
         escapeValue: false, // Required for React / React Native
     },
-    debug: __DEV__,
+    debug: false,
     ns: [namespaces.nonAuth, namespaces.auth],
     defaultNS,
 });
